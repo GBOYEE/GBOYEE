@@ -1,53 +1,64 @@
-# 👋 Hi, I'm Oyebanji Adegboyega
+# 👋 Hi, I'm GBOYEE (Oyebanji Adegboyega)
 
-**AI Systems Engineer** — building autonomous agents, orchestration platforms, and production AI infrastructure.
+**I build AI-powered automation systems that help businesses eliminate repetitive work, generate leads, and scale faster.**
 
-I design and deploy systems that combine frontier LLMs with rigorous engineering: security, observability, and human-in-the-loop governance.
+Over the past 3+ years, I've developed autonomous AI agents, workflow automation pipelines, and backend systems that operate reliably with minimal human input.
 
 ---
 
-## 🚀 What I Build
+## 💼 What I Do
 
-| Project | Description | Tech |
-|---------|-------------|------|
-| **xander-nexus** | Unified control plane for AI agent ecosystems — manage, monitor, and operate all your agents from one dashboard | Next.js, FastAPI, Postgres, Redis, WebSocket |
-| **xander-operator** | Reusable AI automation engine — browser automation, research, task execution with human approval gates | Playwright, Chroma, FastAPI |
-| **aiopsx** | Deployment & monitoring toolkit for AI agents — health checks, rollback, audit trails, policy gates | FastAPI, Streamlit, Prometheus |
-| **OpenClaw** | Multi-agent orchestration framework — RLHF-style loops, shared memory, self-repair | Python, WebSocket, vector DB |
-| **auto-sme** | Deterministic AI content pipeline — template-driven generation with QA validation | Jinja2, WeasyPrint, Ollama |
-| **HiveSec-Ecosystem-Hub** | Security dashboard for agent fleets — auto-discovery, scans, findings store | Streamlit, SQLite/Postgres |
+I help businesses automate their operations with custom AI agents — systems that run 24/7 and handle the repetitive tasks that eat up your team's time.
+
+### What I Build:
+
+| Capability | What It Means For You |
+|------------|----------------------|
+| **AI Agents** | Chatbots, auto-reply, decision systems that work 24/7 |
+| **Lead Generation & Outreach** | Automated prospecting and follow-up — never miss a lead |
+| **Business Process Automation** | Workflow pipelines that run on autopilot |
+| **API Integrations & Backend Systems** | Connect your tools and data seamlessly |
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description | Impact |
+|---------|-------------|--------|
+| **xander-nexus** | Unified control plane for AI agent ecosystems | Manage all agents from one dashboard |
+| **HiveSec-Ecosystem-Hub** | Security dashboard for agent fleets | Auto-discovery, scans, findings store |
+| **aiopsx** | Deployment & monitoring for AI agents | Health checks, rollback, audit trails |
+| **civic-sentinel** | AI-powered code review agent | Automated security analysis |
 
 👉 **[View all 29 repos](https://github.com/GBOYEE?tab=repositories)**
 
 ---
 
-## 📊 Stats
+## 📈 Results
 
-<!-- GitHub-stats stats begin -->
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=GBOYEE&show_icons=true&theme=transparent)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=GBOYEE&layout=compact&theme=transparent)
-<!-- GitHub-stats stats end -->
+Clients typically see:
+- **10-20 hours saved per week** per automated workflow
+- **24/7 operations** — AI doesn't sleep or take breaks
+- **Faster response times** — Instant instead of hours
+- **Scalable processes** — Handle 10x volume without hiring
 
 ---
 
 ## 🛠️ Tech Stack
 
-**AI/ML:** Ollama, llama.cpp, OpenRouter, prompt engineering, vector memory (Chroma/FAISS), RLHF concepts  
-**Backend:** Python, FastAPI, asyncio, Redis, PostgreSQL, Docker, GitHub Actions  
-**Frontend:** Next.js, TypeScript, Tailwind, Streamlit, shadcn/ui  
-**DevOps:** Linux, Nginx, Prometheus, Grafana, CI/CD, observability  
-**Web3:** Solana, smart contracts, crypto integrations
+**AI/ML:** Ollama, GPT/LLM Integration, Vector Memory, Prompt Engineering  
+**Automation:** AI Agents, Workflow Automation, Lead Generation Systems  
+**Backend:** Python, FastAPI, PostgreSQL, Redis, Docker, API Development  
+**Frontend:** Next.js, TypeScript, Streamlit, Tailwind  
 
 ---
 
 ## 🌍 Connect
 
 - **Portfolio:** https://gboyee.github.io
-- **Blog:** https://gboyee.github.io/blog
-- **Email:** Oyebanjiadegboyee@gmail.com
-- **Twitter/X:** [@Gboyee_0](https://twitter.com/Gboyee_0)
+- **Email:** Xanderaicorp@gmail.com
+- **GitHub:** github.com/GBOYEE
 
 ---
 
-> Built with frontier LLMs + rigorous human oversight.  
-> All projects open-source under MIT license.
+> I focus on building systems that don't just work — they deliver real business results.
