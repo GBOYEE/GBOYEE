@@ -2,7 +2,7 @@
 
 **I build AI-powered automation systems that help businesses eliminate repetitive work, generate leads, and scale faster.**
 
-Over the past 3+ years, I've developed autonomous AI agents, workflow automation pipelines, and backend systems that operate reliably with minimal human input.
+Over the past 2+ years, I've developed autonomous AI agents, workflow automation pipelines, and backend systems that operate reliably with minimal human input.
 
 ---
 
